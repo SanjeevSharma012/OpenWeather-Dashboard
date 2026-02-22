@@ -1,0 +1,9 @@
+.SearchBox{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+body {
+  margin: 0;
+}
